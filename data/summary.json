@@ -1,0 +1,10 @@
+{
+  "baseline_count": 300,
+  "optimized_count": 150,
+  "baseline_coverage": 0.602,
+  "optimized_coverage": 0.612,
+  "baseline_exec": 625.51,
+  "optimized_exec": 313.67,
+  "baseline_fde": 0.513,
+  "optimized_fde": 0.56
+}

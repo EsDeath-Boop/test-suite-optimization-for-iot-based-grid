@@ -1,0 +1,14 @@
+[
+  "High Load",
+  "Low Load",
+  "Peak Evening Demand",
+  "DER Overproduction",
+  "Network Congestion",
+  "RF Interference",
+  "Voltage Fluctuation",
+  "Outage Recovery",
+  "Firmware Update Handling",
+  "Low Battery Sensor Mode",
+  "High Latency Cloud Link",
+  "Normal Operation"
+]

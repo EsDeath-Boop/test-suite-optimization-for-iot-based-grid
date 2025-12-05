@@ -1,0 +1,702 @@
+[
+  {
+    "id": 1,
+    "type": "PMU",
+    "protocol": "Wi-SUN",
+    "cpu": 66,
+    "fault_prob": 0.06
+  },
+  {
+    "id": 2,
+    "type": "DER",
+    "protocol": "Zigbee",
+    "cpu": 125,
+    "fault_prob": 0.11
+  },
+  {
+    "id": 3,
+    "type": "Sensor",
+    "protocol": "Zigbee",
+    "cpu": 138,
+    "fault_prob": 0.13
+  },
+  {
+    "id": 4,
+    "type": "DER",
+    "protocol": "LoRaWAN",
+    "cpu": 150,
+    "fault_prob": 0.19
+  },
+  {
+    "id": 5,
+    "type": "Sensor",
+    "protocol": "LoRaWAN",
+    "cpu": 67,
+    "fault_prob": 0.22
+  },
+  {
+    "id": 6,
+    "type": "Sensor",
+    "protocol": "Wi-SUN",
+    "cpu": 78,
+    "fault_prob": 0.12
+  },
+  {
+    "id": 7,
+    "type": "SmartMeter",
+    "protocol": "LoRaWAN",
+    "cpu": 131,
+    "fault_prob": 0.26
+  },
+  {
+    "id": 8,
+    "type": "PMU",
+    "protocol": "Wi-SUN",
+    "cpu": 165,
+    "fault_prob": 0.11
+  },
+  {
+    "id": 9,
+    "type": "Sensor",
+    "protocol": "Wi-SUN",
+    "cpu": 76,
+    "fault_prob": 0.22
+  },
+  {
+    "id": 10,
+    "type": "Sensor",
+    "protocol": "LoRaWAN",
+    "cpu": 193,
+    "fault_prob": 0.21
+  },
+  {
+    "id": 11,
+    "type": "Sensor",
+    "protocol": "Wi-SUN",
+    "cpu": 69,
+    "fault_prob": 0.17
+  },
+  {
+    "id": 12,
+    "type": "DER",
+    "protocol": "LoRaWAN",
+    "cpu": 107,
+    "fault_prob": 0.22
+  },
+  {
+    "id": 13,
+    "type": "SmartMeter",
+    "protocol": "LoRaWAN",
+    "cpu": 96,
+    "fault_prob": 0.12
+  },
+  {
+    "id": 14,
+    "type": "Sensor",
+    "protocol": "Wi-SUN",
+    "cpu": 148,
+    "fault_prob": 0.18
+  },
+  {
+    "id": 15,
+    "type": "PMU",
+    "protocol": "Wi-SUN",
+    "cpu": 157,
+    "fault_prob": 0.17
+  },
+  {
+    "id": 16,
+    "type": "DER",
+    "protocol": "Wi-SUN",
+    "cpu": 143,
+    "fault_prob": 0.25
+  },
+  {
+    "id": 17,
+    "type": "SmartMeter",
+    "protocol": "Wi-SUN",
+    "cpu": 165,
+    "fault_prob": 0.25
+  },
+  {
+    "id": 18,
+    "type": "DER",
+    "protocol": "Wi-SUN",
+    "cpu": 143,
+    "fault_prob": 0.21
+  },
+  {
+    "id": 19,
+    "type": "SmartMeter",
+    "protocol": "LoRaWAN",
+    "cpu": 148,
+    "fault_prob": 0.19
+  },
+  {
+    "id": 20,
+    "type": "SmartMeter",
+    "protocol": "LoRaWAN",
+    "cpu": 72,
+    "fault_prob": 0.11
+  },
+  {
+    "id": 21,
+    "type": "SmartMeter",
+    "protocol": "Zigbee",
+    "cpu": 69,
+    "fault_prob": 0.14
+  },
+  {
+    "id": 22,
+    "type": "Sensor",
+    "protocol": "LoRaWAN",
+    "cpu": 154,
+    "fault_prob": 0.17
+  },
+  {
+    "id": 23,
+    "type": "PMU",
+    "protocol": "Wi-SUN",
+    "cpu": 186,
+    "fault_prob": 0.12
+  },
+  {
+    "id": 24,
+    "type": "PMU",
+    "protocol": "LoRaWAN",
+    "cpu": 168,
+    "fault_prob": 0.2
+  },
+  {
+    "id": 25,
+    "type": "PMU",
+    "protocol": "Zigbee",
+    "cpu": 178,
+    "fault_prob": 0.19
+  },
+  {
+    "id": 26,
+    "type": "SmartMeter",
+    "protocol": "LoRaWAN",
+    "cpu": 109,
+    "fault_prob": 0.15
+  },
+  {
+    "id": 27,
+    "type": "PMU",
+    "protocol": "LoRaWAN",
+    "cpu": 85,
+    "fault_prob": 0.17
+  },
+  {
+    "id": 28,
+    "type": "SmartMeter",
+    "protocol": "Wi-SUN",
+    "cpu": 147,
+    "fault_prob": 0.25
+  },
+  {
+    "id": 29,
+    "type": "Sensor",
+    "protocol": "LoRaWAN",
+    "cpu": 101,
+    "fault_prob": 0.06
+  },
+  {
+    "id": 30,
+    "type": "PMU",
+    "protocol": "Wi-SUN",
+    "cpu": 101,
+    "fault_prob": 0.28
+  },
+  {
+    "id": 31,
+    "type": "SmartMeter",
+    "protocol": "Zigbee",
+    "cpu": 115,
+    "fault_prob": 0.05
+  },
+  {
+    "id": 32,
+    "type": "Sensor",
+    "protocol": "Zigbee",
+    "cpu": 191,
+    "fault_prob": 0.29
+  },
+  {
+    "id": 33,
+    "type": "Sensor",
+    "protocol": "Zigbee",
+    "cpu": 150,
+    "fault_prob": 0.26
+  },
+  {
+    "id": 34,
+    "type": "Sensor",
+    "protocol": "LoRaWAN",
+    "cpu": 192,
+    "fault_prob": 0.3
+  },
+  {
+    "id": 35,
+    "type": "SmartMeter",
+    "protocol": "Zigbee",
+    "cpu": 103,
+    "fault_prob": 0.13
+  },
+  {
+    "id": 36,
+    "type": "DER",
+    "protocol": "Zigbee",
+    "cpu": 51,
+    "fault_prob": 0.07
+  },
+  {
+    "id": 37,
+    "type": "PMU",
+    "protocol": "Zigbee",
+    "cpu": 196,
+    "fault_prob": 0.1
+  },
+  {
+    "id": 38,
+    "type": "Sensor",
+    "protocol": "Zigbee",
+    "cpu": 128,
+    "fault_prob": 0.15
+  },
+  {
+    "id": 39,
+    "type": "PMU",
+    "protocol": "Wi-SUN",
+    "cpu": 63,
+    "fault_prob": 0.08
+  },
+  {
+    "id": 40,
+    "type": "DER",
+    "protocol": "Zigbee",
+    "cpu": 184,
+    "fault_prob": 0.2
+  },
+  {
+    "id": 41,
+    "type": "SmartMeter",
+    "protocol": "Wi-SUN",
+    "cpu": 172,
+    "fault_prob": 0.11
+  },
+  {
+    "id": 42,
+    "type": "SmartMeter",
+    "protocol": "Wi-SUN",
+    "cpu": 191,
+    "fault_prob": 0.13
+  },
+  {
+    "id": 43,
+    "type": "PMU",
+    "protocol": "Zigbee",
+    "cpu": 101,
+    "fault_prob": 0.25
+  },
+  {
+    "id": 44,
+    "type": "Sensor",
+    "protocol": "LoRaWAN",
+    "cpu": 77,
+    "fault_prob": 0.2
+  },
+  {
+    "id": 45,
+    "type": "Sensor",
+    "protocol": "Zigbee",
+    "cpu": 148,
+    "fault_prob": 0.1
+  },
+  {
+    "id": 46,
+    "type": "DER",
+    "protocol": "LoRaWAN",
+    "cpu": 146,
+    "fault_prob": 0.17
+  },
+  {
+    "id": 47,
+    "type": "Sensor",
+    "protocol": "Wi-SUN",
+    "cpu": 84,
+    "fault_prob": 0.05
+  },
+  {
+    "id": 48,
+    "type": "DER",
+    "protocol": "Zigbee",
+    "cpu": 163,
+    "fault_prob": 0.28
+  },
+  {
+    "id": 49,
+    "type": "DER",
+    "protocol": "Zigbee",
+    "cpu": 182,
+    "fault_prob": 0.22
+  },
+  {
+    "id": 50,
+    "type": "SmartMeter",
+    "protocol": "Zigbee",
+    "cpu": 99,
+    "fault_prob": 0.08
+  },
+  {
+    "id": 51,
+    "type": "PMU",
+    "protocol": "Zigbee",
+    "cpu": 79,
+    "fault_prob": 0.1
+  },
+  {
+    "id": 52,
+    "type": "PMU",
+    "protocol": "Zigbee",
+    "cpu": 184,
+    "fault_prob": 0.19
+  },
+  {
+    "id": 53,
+    "type": "DER",
+    "protocol": "LoRaWAN",
+    "cpu": 106,
+    "fault_prob": 0.1
+  },
+  {
+    "id": 54,
+    "type": "PMU",
+    "protocol": "LoRaWAN",
+    "cpu": 145,
+    "fault_prob": 0.26
+  },
+  {
+    "id": 55,
+    "type": "SmartMeter",
+    "protocol": "LoRaWAN",
+    "cpu": 187,
+    "fault_prob": 0.26
+  },
+  {
+    "id": 56,
+    "type": "DER",
+    "protocol": "LoRaWAN",
+    "cpu": 113,
+    "fault_prob": 0.11
+  },
+  {
+    "id": 57,
+    "type": "DER",
+    "protocol": "LoRaWAN",
+    "cpu": 173,
+    "fault_prob": 0.1
+  },
+  {
+    "id": 58,
+    "type": "PMU",
+    "protocol": "Zigbee",
+    "cpu": 65,
+    "fault_prob": 0.1
+  },
+  {
+    "id": 59,
+    "type": "Sensor",
+    "protocol": "LoRaWAN",
+    "cpu": 147,
+    "fault_prob": 0.18
+  },
+  {
+    "id": 60,
+    "type": "SmartMeter",
+    "protocol": "Wi-SUN",
+    "cpu": 179,
+    "fault_prob": 0.08
+  },
+  {
+    "id": 61,
+    "type": "SmartMeter",
+    "protocol": "LoRaWAN",
+    "cpu": 104,
+    "fault_prob": 0.15
+  },
+  {
+    "id": 62,
+    "type": "SmartMeter",
+    "protocol": "Zigbee",
+    "cpu": 126,
+    "fault_prob": 0.28
+  },
+  {
+    "id": 63,
+    "type": "SmartMeter",
+    "protocol": "Wi-SUN",
+    "cpu": 73,
+    "fault_prob": 0.24
+  },
+  {
+    "id": 64,
+    "type": "PMU",
+    "protocol": "Wi-SUN",
+    "cpu": 126,
+    "fault_prob": 0.08
+  },
+  {
+    "id": 65,
+    "type": "SmartMeter",
+    "protocol": "Zigbee",
+    "cpu": 157,
+    "fault_prob": 0.22
+  },
+  {
+    "id": 66,
+    "type": "Sensor",
+    "protocol": "Zigbee",
+    "cpu": 133,
+    "fault_prob": 0.21
+  },
+  {
+    "id": 67,
+    "type": "PMU",
+    "protocol": "LoRaWAN",
+    "cpu": 190,
+    "fault_prob": 0.12
+  },
+  {
+    "id": 68,
+    "type": "SmartMeter",
+    "protocol": "LoRaWAN",
+    "cpu": 82,
+    "fault_prob": 0.25
+  },
+  {
+    "id": 69,
+    "type": "PMU",
+    "protocol": "LoRaWAN",
+    "cpu": 183,
+    "fault_prob": 0.3
+  },
+  {
+    "id": 70,
+    "type": "DER",
+    "protocol": "Zigbee",
+    "cpu": 138,
+    "fault_prob": 0.23
+  },
+  {
+    "id": 71,
+    "type": "DER",
+    "protocol": "LoRaWAN",
+    "cpu": 154,
+    "fault_prob": 0.17
+  },
+  {
+    "id": 72,
+    "type": "DER",
+    "protocol": "Wi-SUN",
+    "cpu": 125,
+    "fault_prob": 0.08
+  },
+  {
+    "id": 73,
+    "type": "Sensor",
+    "protocol": "LoRaWAN",
+    "cpu": 170,
+    "fault_prob": 0.14
+  },
+  {
+    "id": 74,
+    "type": "PMU",
+    "protocol": "Zigbee",
+    "cpu": 190,
+    "fault_prob": 0.24
+  },
+  {
+    "id": 75,
+    "type": "DER",
+    "protocol": "LoRaWAN",
+    "cpu": 167,
+    "fault_prob": 0.14
+  },
+  {
+    "id": 76,
+    "type": "PMU",
+    "protocol": "Zigbee",
+    "cpu": 94,
+    "fault_prob": 0.26
+  },
+  {
+    "id": 77,
+    "type": "Sensor",
+    "protocol": "Zigbee",
+    "cpu": 187,
+    "fault_prob": 0.23
+  },
+  {
+    "id": 78,
+    "type": "PMU",
+    "protocol": "Zigbee",
+    "cpu": 158,
+    "fault_prob": 0.13
+  },
+  {
+    "id": 79,
+    "type": "SmartMeter",
+    "protocol": "Zigbee",
+    "cpu": 109,
+    "fault_prob": 0.23
+  },
+  {
+    "id": 80,
+    "type": "PMU",
+    "protocol": "Zigbee",
+    "cpu": 124,
+    "fault_prob": 0.07
+  },
+  {
+    "id": 81,
+    "type": "SmartMeter",
+    "protocol": "Wi-SUN",
+    "cpu": 133,
+    "fault_prob": 0.29
+  },
+  {
+    "id": 82,
+    "type": "PMU",
+    "protocol": "Wi-SUN",
+    "cpu": 110,
+    "fault_prob": 0.19
+  },
+  {
+    "id": 83,
+    "type": "PMU",
+    "protocol": "Wi-SUN",
+    "cpu": 101,
+    "fault_prob": 0.05
+  },
+  {
+    "id": 84,
+    "type": "Sensor",
+    "protocol": "Wi-SUN",
+    "cpu": 104,
+    "fault_prob": 0.24
+  },
+  {
+    "id": 85,
+    "type": "PMU",
+    "protocol": "Wi-SUN",
+    "cpu": 133,
+    "fault_prob": 0.26
+  },
+  {
+    "id": 86,
+    "type": "Sensor",
+    "protocol": "Wi-SUN",
+    "cpu": 110,
+    "fault_prob": 0.29
+  },
+  {
+    "id": 87,
+    "type": "DER",
+    "protocol": "Zigbee",
+    "cpu": 65,
+    "fault_prob": 0.16
+  },
+  {
+    "id": 88,
+    "type": "PMU",
+    "protocol": "Zigbee",
+    "cpu": 129,
+    "fault_prob": 0.23
+  },
+  {
+    "id": 89,
+    "type": "DER",
+    "protocol": "Zigbee",
+    "cpu": 147,
+    "fault_prob": 0.11
+  },
+  {
+    "id": 90,
+    "type": "SmartMeter",
+    "protocol": "Wi-SUN",
+    "cpu": 89,
+    "fault_prob": 0.25
+  },
+  {
+    "id": 91,
+    "type": "DER",
+    "protocol": "LoRaWAN",
+    "cpu": 153,
+    "fault_prob": 0.05
+  },
+  {
+    "id": 92,
+    "type": "DER",
+    "protocol": "Zigbee",
+    "cpu": 72,
+    "fault_prob": 0.08
+  },
+  {
+    "id": 93,
+    "type": "DER",
+    "protocol": "Wi-SUN",
+    "cpu": 89,
+    "fault_prob": 0.24
+  },
+  {
+    "id": 94,
+    "type": "DER",
+    "protocol": "LoRaWAN",
+    "cpu": 103,
+    "fault_prob": 0.16
+  },
+  {
+    "id": 95,
+    "type": "SmartMeter",
+    "protocol": "Zigbee",
+    "cpu": 103,
+    "fault_prob": 0.23
+  },
+  {
+    "id": 96,
+    "type": "PMU",
+    "protocol": "Wi-SUN",
+    "cpu": 127,
+    "fault_prob": 0.2
+  },
+  {
+    "id": 97,
+    "type": "PMU",
+    "protocol": "LoRaWAN",
+    "cpu": 154,
+    "fault_prob": 0.07
+  },
+  {
+    "id": 98,
+    "type": "SmartMeter",
+    "protocol": "LoRaWAN",
+    "cpu": 66,
+    "fault_prob": 0.27
+  },
+  {
+    "id": 99,
+    "type": "Sensor",
+    "protocol": "Zigbee",
+    "cpu": 60,
+    "fault_prob": 0.18
+  },
+  {
+    "id": 100,
+    "type": "SmartMeter",
+    "protocol": "Wi-SUN",
+    "cpu": 133,
+    "fault_prob": 0.24
+  }
+]
